@@ -2,7 +2,7 @@ import requests
 
 
 def main():
-    print("Hello from UV! 🚀")
+    print("Hello from UV! ❤️ 🚀")
 
 
 def get_cat_fact():
